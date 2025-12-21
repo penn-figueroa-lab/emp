@@ -1,0 +1,30 @@
+repositories:
+
+  src/se3_lpvds:
+    type: git
+    url: https://github.com/sunan-sun/se3_lpvds.git
+
+  src/se3_elastic:
+    type: git
+    url: https://github.com/sunan-sun/se3_elastic.git
+
+
+  # sub-deps listed explicitly
+
+  src/se3_lpvds/src/lpvds:
+    type: git
+    url: https://github.com/sunan-sun/lpvds.git
+    
+  src/se3_lpvds/src/quaternion_ds:
+    type: git
+    url: https://github.com/sunan-sun/quaternion_ds.git
+
+  src/se3_lpvds/src/lpvds/src/damm:
+    type: git
+    url: https://github.com/sunan-sun//damm.git
+    version: main
+
+  src/se3_lpvds/src/lpvds/src/dsopt:
+    type: git
+    url: https://github.com/sunan-sun//dsopt.git
+    version: main
