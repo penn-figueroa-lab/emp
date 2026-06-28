@@ -18,3 +18,8 @@ Please use ```main.ipynb``` for example usage.
 ## Todo
 Adding simulation example
 
+## License
+This project is licensed for non-commercial research use under the Penn Software license. See [LICENSE.md](LICENSE.md) for details.
+
+Copyright (C) 2025 The Trustees of the University of Pennsylvania.
+
