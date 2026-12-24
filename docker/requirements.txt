@@ -1,0 +1,16 @@
+# Versions of December 2025 that still support Python 3.9 (the version in the saved notebook).
+numpy==2.0.2
+scipy==1.13.1
+matplotlib==3.9.4
+scikit-learn==1.6.1
+joblib==1.5.3
+gmr==2.0.2
+cvxpy==1.7.5
+clarabel==0.11.1
+mosek==11.0.29
+# only for docker/lasa_table1.py: baseline of Table I and the LASA data set
+casadi==3.7.2
+pyLasaDataset==0.1.1
+# to run main.ipynb without a browser
+nbconvert==7.16.6
+ipykernel==6.30.1
