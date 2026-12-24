@@ -29,7 +29,7 @@ EMP learns a motion policy (a stable dynamical system for position and orientati
 
 - **Table I of the paper is reproduced.** On the LASA data set all six violation percentages are within 2.0 points of the paper, and the two new ways to learn the Lyapunov matrix P are much faster than the baseline (21 to 588 times, paper 9 to 47).
 - **The adaptation works.** For 50 random new start and goal poses the position policy reaches the goal in 50 of 50 cases, also from 50 starts away from the trajectory; the orientation policy in 49 of 50. The stability conditions of the paper hold after every update and the shape of the demonstration is kept.
-- **The 30 Hz are not reached.** One complete update takes 246 ms (4 Hz) on our CPU; 152 ms of this is outside the solver, so MOSEK alone cannot close the gap.
+- **The update rate cannot be compared directly.** One complete update takes 246 ms (4 Hz) on our CPU, 152 ms of it outside the solver; the paper reports about 30 Hz. The computer and the solver are different, and the paper does not say which parts the 30 Hz include.
 - **The unchanged notebook does not give its saved orientation outputs on our machine**: the demonstration gets the opposite quaternion sign of the bundled model. With one added line the saved outputs come back (see Steps 4).
 - The robot experiments (Table II) are not in the repository: no robot code, simulator or task data. They were not tested.
 
